@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saadaq Abukar | Dhiirigelin</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      margin-top: 20px;
+      font-size: 2.3rem;
+      letter-spacing: 1px;
+      animation: slideDown 2s ease;
+    }
+
+    .quote {
+      margin-top: 25px;
+      font-size: 1.2rem;
+      width: 80%;
+      max-width: 600px;
+      line-height: 1.8;
+      color: #f0f0f0;
+      animation: fadeIn 3s ease-in-out;
+      min-height: 60px;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <img src="sadaq.jpeg" alt="Saadaq Abukar">
+  <h1>Saadaq Abukar Husein</h1>
+  <div class="quote" id="quoteBox">Noloshu waa safar, ha niyad jabin mar kasta oo ay adkaato.</div>
+
+  <footer>© 2025 Saadaq Abukar | Dhiirigelin iyo Horumar</footer>
+
+  <script>
+    const quotes = [
+      "Guusha ma timaado si sahlan, balse waxay timaadaa markaad diido inaad is dhiibto.",
+      "Tallaabo yar oo sax ah ayaa kaa fogeyn karta meel aad hore uga baqaysay.",
+      "Ma jiro waqtiga ku habboon – adiga ayaa waqtiga hagaajin kara.",
+      "Hadafka nolosha waa inaad noqoto qofka ugu fiican ee naftaada.",
+      "Ha sugina dhiirigelin, adiga ayaa noqda sababta dhiirigelintaada."
+    ];
+
+    let index = 0;
+    setInterval(() => {
+      const quoteBox = document.getElementById("quoteBox");
+      quoteBox.style.opacity = 0;
+      setTimeout(() => {
+        index = (index + 1) % quotes.length;
+        quoteBox.textContent = quotes[index];
+        quoteBox.style.opacity = 1;
+      }, 600);
+    }, 5000);
+  </script>
+  <img src="POI.png" alt="Saadaq Abukar"
+</body>
+</html>
